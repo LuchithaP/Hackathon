@@ -4,7 +4,7 @@
 
 Decoding left- vs. right-hand motor imagery from the EEG of stroke patients undergoing BCI-driven rehabilitation, and testing whether Riemannian-geometry classifiers can beat the standard clinical pipeline.
 
-![Motor Imagery EEG Decoding Overview](assets/overview.png)
+![Motor Imagery EEG Decoding Overview](overview.webp)
 
 ## 📌 Highlights
 
